@@ -21,7 +21,7 @@ _Disclaimer: Yes, AI helped me build this - the the focus on **helped**._
 
 - [[Installation]]
 - [[Quick Start]]
-- [[Handlers Overview]]
+- [[Handlers Guide]]
 - [[Cloudflare Workers Guide]]
 - [[How It Works]]
 - [[API Reference]]
