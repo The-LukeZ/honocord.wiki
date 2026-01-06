@@ -83,4 +83,4 @@ wrangler secret put DISCORD_APPLICATION_ID
 
 - [[Registering Commands]] - Deploy your commands to Discord
 - [[Quick Start]] - Build your first bot
-- [[Cloudflare Workers]] - Deploy the bot to Cloudflare Workers
+- [[Cloudflare Workers Guide]] - Deploy the bot to Cloudflare Workers
