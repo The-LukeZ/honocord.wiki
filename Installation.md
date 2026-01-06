@@ -51,6 +51,6 @@ IS_CF_WORKER=true
 
 ## Next Steps
 
-- [[Quick Start Guide]] - Build your first bot
+- [[Quick Start]] - Build your first bot
 - [[Cloudflare Workers Setup]] - Deploy to the edge
 - [[Environment Variables]] - Configure your bot
