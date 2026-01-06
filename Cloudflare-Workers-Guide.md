@@ -148,6 +148,8 @@ await interaction.context.env.MY_KV.get("key");
 // Don't confuse .context with .contexts ...
 ```
 
+[See a full example here.](https://github.com/The-LukeZ/honocord-examples/tree/main/examples/cloudflare-workers)
+
 ## Best Practices
 
 - Use secrets only
