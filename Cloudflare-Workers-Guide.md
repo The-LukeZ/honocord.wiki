@@ -7,6 +7,8 @@ Hono is designed (primarily) for Cloudflare Workers, while Honocord works well w
 - No cold starts, instant scaling
 - Honocord auto-manages async via `waitUntil`
 
+[**See a full example here**](https://github.com/The-LukeZ/honocord-examples/tree/main/examples/cloudflare-workers)
+
 ## Project Setup
 
 ### 1. Initialize
@@ -148,7 +150,7 @@ await interaction.context.env.MY_KV.get("key");
 // Don't confuse .context with .contexts ...
 ```
 
-[See a full example here.](https://github.com/The-LukeZ/honocord-examples/tree/main/examples/cloudflare-workers)
+[**See a full example here**](https://github.com/The-LukeZ/honocord-examples/tree/main/examples/cloudflare-workers)
 
 ## Best Practices
 
