@@ -237,4 +237,4 @@ await interaction.reply("Secret message", true); // Ephemeral
 ## Next Steps
 
 - [[Environment Variables]] - Configuration
-- [[Examples]] - Full working implementations
+- [Examples](https://github.com/The-LukeZ/honocord-examples) - Full working implementations
