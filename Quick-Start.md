@@ -147,5 +147,5 @@ bot.loadHandlers(buttonCommand);
 ## Next Steps
 
 - [[Handlers Guide]] - Learn about different handler types
-- [[Cloudflare Workers]] - Deploy to production
+- [[Cloudflare Workers Guide]] - Deploy to production
 - [[How It Works]] - Understand the architecture
