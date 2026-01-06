@@ -17,7 +17,7 @@ Honocord bridges Discord's Interaction API with Hono's lightweight web framework
 
 _Disclaimer: Yes, AI helped me build this - the the focus on **helped**._
 
-## Quick Links
+## Wiki
 
 - [[Installation]]
 - [[Quick Start]]
@@ -25,15 +25,21 @@ _Disclaimer: Yes, AI helped me build this - the the focus on **helped**._
 - [[Cloudflare Workers Guide]]
 - [[How It Works]]
 
+Also get familiar with [Discord.js](https://discord.js.org/docs/) and [Discord API Concepts](https://discord.com/developers/docs/intro).
+
 ## Getting Help
 
 If you encounter issues or have questions:
-- Check the [Examples](https://github.com/The-LukeZ/honocord-examples) repo
+
+- Check the [Examples][examples] repo
 - Review the documentation pages
 - Open an issue on GitHub
 
 ## Examples
 
-Browse the [Examples](https://github.com/The-LukeZ/honocord-examples) repo for complete, working implementations:
+Browse the [Examples][examples] repo for complete, working implementations:
+
 - **cloudflare-workers** - Basic bot on Cloudflare Workers
 - **custom-hono-integration** - Integration with existing Hono apps (with Bun)
+
+[examples]: https://github.com/The-LukeZ/honocord-examples
