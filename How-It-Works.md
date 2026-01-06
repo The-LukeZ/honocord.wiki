@@ -224,5 +224,4 @@ Since interactions are stateless HTTP requests, you gotta implement the followin
 ## Next Steps
 
 - [[Handlers Guide]]- Deep dive into each handler type
-- [[API Reference]] - Complete method documentation
-- [[Examples]] - See full implementations
+- [Examples](https://github.com/The-LukeZ/honocord-examples) - See full implementations
