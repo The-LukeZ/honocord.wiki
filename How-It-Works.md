@@ -1,43 +1,5 @@
 Understanding Honocord's architecture and philosophy will help you build better Discord bots.
 
-## Core Philosophy
-
-Honocord is built on three key principles:
-
-### 1. **Handler-Based Architecture**
-
-Instead of monolithic command files, Honocord uses handlers which don't need to return a response.
-
-### 2. **Web-First Design**
-
-Discord interactions are HTTP webhooks at their core. Honocord embraces this by:
-
-- Building on **Hono**, a fast web framework
-- Supporting any deployment platform that can run JavaScript
-- Leveraging edge computing for global low-latency responses
-
-### 3. **Zero Opinions on Infrastructure**
-
-Honocord doesn't force you into a specific deployment model:
-
-- Run on Cloudflare Workers, Node.js or Bun (idk if other edge platforms can as well, open an issue if there are issues please)
-- Integrate with existing Hono applications
-- Choose your own database, caching, and storage solutions
-
-## Architecture Overview
-
-```
-Discord → HTTP POST → Your Server → Honocord Router → Handler → Response
-```
-
-### Request Flow
-
-1. **Discord sends an interaction** to your configured endpoint
-2. **Signature verification** ensures the request is from Discord
-3. **Honocord routes** the interaction to the appropriate handler and responds prematurely to the request (because you are expected to respond to the interaction yourself)
-4. **Handler executes** your business logic
-5. **Interaction Response** back to Discord (or deferred for async processing)
-
 ## Key Components
 
 ### The Honocord Class
