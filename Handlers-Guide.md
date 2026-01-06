@@ -236,6 +236,5 @@ await interaction.reply("Secret message", true); // Ephemeral
 
 ## Next Steps
 
-- [[API Reference]] - Complete method documentation
 - [[Environment Variables]] - Configuration
 - [[Examples]] - Full working implementations
