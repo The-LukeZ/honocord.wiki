@@ -19,7 +19,7 @@ cd my-discord-bot
 pnpm add honocord
 ```
 
-### 2. wrangler.toml
+### 2. wrangler.jsonc
 
 ```jsonc
 {
