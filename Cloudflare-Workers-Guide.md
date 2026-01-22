@@ -137,7 +137,7 @@ import type { BaseHonocordEnv, BaseInteractionContext } from "honocord";
 // `Env` is from the generates types by wrangler
 type WorkerEnv = Env;
 
-export type Env = BaseHonocordEnv<WorkerEnv>;
+export type MyEnv = BaseHonocordEnv<WorkerEnv>;
 export type Context = BaseInteractionContext<WorkerEnv>;
 ```
 
