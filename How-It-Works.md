@@ -132,7 +132,9 @@ app.get("/api/users", getUsersHandler);
 
 // Add Discord interactions
 const bot = new Honocord();
-app.post("/interactions", bot.handle);
+app.post("/interactions", bot.handle); // This only responds to post requests on this route
+// you have to mount the honocord app due to type issues and to make it as easy as possible
+app.mount("/discord", bot.getApp().fetch);
 
 export default app;
 ```
