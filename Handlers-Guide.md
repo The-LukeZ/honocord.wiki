@@ -11,6 +11,13 @@ Handlers are the core of Honocord. Each handler type manages a different kind of
 | `ComponentHandler`      | Buttons, selects  | Message components      |
 | `ModalHandler`          | Modal submissions | Form dialogs            |
 
+> [!IMPORTANT]
+> For `ContextCommandHandler` and `ComponentHandler` you **have** to specify all type params - for example:
+> - `ContextCommandHandler<MyContext, ContextCommandType.Message>(ContextCommandType.Message)`
+> - `ComponentHandler<MyContext, ComponentType.StringSelect>("", ComponentType.StringSelect)`
+> 
+> Otherwise Typescript doesn't recognize that you provided it in the constructor - if you know how to fix this, please make a PR.
+
 ## SlashCommandHandler
 
 Handles slash commands (`/command`) with full autocomplete support.
