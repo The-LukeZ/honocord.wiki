@@ -81,16 +81,20 @@ Handles context menu commands (right-click menus in Discord).
 ```typescript
 import { ContextCommandHandler, ApplicationCommandType } from "honocord";
 
-const getUserInfo = new ContextCommandHandler()
+const getUserInfo = new ContextCommandHandler<MyContext, ContextCommandType.User>(ContextCommandType.User)
   .setName("Get User Info")
-  .setType(ApplicationCommandType.User)
   .addHandler(async (interaction) => {
     const user = interaction.targetUser;
     await interaction.reply(`User: ${user.username}`);
   });
-```
 
-For message context commands, see [Discord.js ApplicationCommandType](https://discord.js.org/docs/packages/discord.js/stable/ApplicationCommandType:Enum).
+const getMessageInfo = new ContextCommandHandler<MyContext, ContextCommandType.Message>(ContextCommandType.Message)
+  .setName("Get User Info")
+  .addHandler(async (interaction) => {
+    const message = interaction.targetMessage;
+    await interaction.reply(`Message ID: ${message.id}`);
+  });
+```
 
 ## ComponentHandler
 
@@ -101,11 +105,12 @@ Handles interactions with message components (buttons, select menus).
 ```typescript
 import { ComponentHandler } from "honocord";
 
-const confirmHandler = new ComponentHandler("confirm").addHandler(
-  async (interaction) => {
-    await interaction.update("✅ Confirmed!");
-  }
-);
+const confirmHandler = new ComponentHandler<MyContext, ComponentType.StringSelect>(
+  "confirm",
+  ComponentType.StringSelect,
+).addHandler(async (interaction) => {
+  await interaction.update("✅ Confirmed!");
+});
 ```
 
 ### With Parsing Custom IDs
